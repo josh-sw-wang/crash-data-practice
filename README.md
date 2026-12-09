@@ -1,2 +1,5 @@
 # crash-data-practice
-crash data from https://www-fars.nhtsa.dot.gov/Trends/TrendsOccupants.aspx
+Population-Adjusted Fatalities by Age Group in Georgia from 1994-2024
+
+crash data from https://www-fars.nhtsa.dot.gov/Trends/TrendsOccupants.aspx 
+population data from https://oasis.state.ga.us/animatedchartingtool/CountyPop
